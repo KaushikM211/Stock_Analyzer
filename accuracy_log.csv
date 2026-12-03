@@ -460,3 +460,8 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-01,22:10,Daily 2026-12-01,APLAPOLLO.NS,APL Apollo Tubes Limited,01 Dec 2026,1605.98,1605.0,2026-12-01,-0.06,UNDER,True,
 2026-12-01,22:10,Daily 2026-12-01,TMCV.NS,Tata Motors Limited,01 Dec 2026,429.33,433.5,2026-12-01,0.97,OVER,True,
 2026-12-01,22:10,Daily 2026-12-01,RRKABEL.NS,R R Kabel Limited,01 Dec 2026,1795.8,1800.0,2026-12-01,0.23,OVER,True,
+2026-11-26,19:18,Live 00:41 IST,MRPL.NS,Mangalore Refinery and Petrochemicals Limited,03 Dec 2026,164.21,164.0,2026-12-03,-0.13,UNDER,True,
+2026-12-03,03:23,Daily 2026-12-03,APLAPOLLO.NS,APL Apollo Tubes Limited,03 Dec 2026,1619.76,1635.0,2026-12-03,0.94,OVER,True,
+2026-12-03,03:23,Daily 2026-12-03,ANTHEM.NS,Anthem Biosciences Limited,02 Dec 2026,1036.38,1020.0,2026-12-03,-1.58,UNDER,True,Checked on 2026-12-03 (next trading day after 02 Dec 2026)
+2026-12-03,03:23,Daily 2026-12-03,CARTRADE.NS,CarTrade Tech Limited,03 Dec 2026,2502.09,2525.0,2026-12-03,0.92,OVER,True,
+2026-12-03,03:23,Daily 2026-12-03,STLTECH.NS,Sterlite Technologies Limited,03 Dec 2026,675.91,674.85,2026-12-03,-0.16,UNDER,True,

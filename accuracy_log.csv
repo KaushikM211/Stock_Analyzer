@@ -467,3 +467,4 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-03,03:23,Daily 2026-12-03,STLTECH.NS,Sterlite Technologies Limited,03 Dec 2026,675.91,674.85,2026-12-03,-0.16,UNDER,True,
 2026-12-02,00:33,Live 05:53 IST,ADANIENSOL.NS,Adani Energy Solutions Limited,04 Dec 2026,1325.7,1362.0,2026-12-04,2.74,OVER,True,
 2026-12-03,12:00,Live 17:21 IST,STLTECH.NS,Sterlite Technologies Limited,04 Dec 2026,671.02,668.95,2026-12-04,-0.31,UNDER,True,
+2026-11-26,19:18,Live 00:41 IST,FLUOROCHEM.NS,Gujarat Fluorochemicals Limited,07 Dec 2026,4715.14,5290.0,2026-12-07,12.19,OVER,False,

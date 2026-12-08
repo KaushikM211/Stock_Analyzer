@@ -1,5 +1,4 @@
 Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy_Price,Actual_Open,Actual_Price_Date,Error_Pct,Direction,Within_Threshold,Note
-2026-06-10,11:15,EOD 16:35 IST,LALPATHLAB.NS,Dr. Lal PathLabs Limited,12 Jun 2026,1569.3,1607.6,2026-06-12,2.44,OVER,True,
 2026-06-11,13:10,EOD 18:29 IST,MMTC.NS,MMTC Limited,15 Jun 2026,62.95,70.0,2026-06-15,11.2,OVER,False,
 2026-06-12,12:52,EOD 18:11 IST,NAVA.NS,Nava Limited,15 Jun 2026,583.81,596.0,2026-06-15,2.09,OVER,True,
 2026-06-11,13:10,EOD 18:29 IST,ICICIAMC.NS,ICICI PRUDENTIAL AMC LTD,16 Jun 2026,3177.44,3296.0,2026-06-16,3.73,OVER,False,
@@ -468,3 +467,4 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-02,00:33,Live 05:53 IST,ADANIENSOL.NS,Adani Energy Solutions Limited,04 Dec 2026,1325.7,1362.0,2026-12-04,2.74,OVER,True,
 2026-12-03,12:00,Live 17:21 IST,STLTECH.NS,Sterlite Technologies Limited,04 Dec 2026,671.02,668.95,2026-12-04,-0.31,UNDER,True,
 2026-11-26,19:18,Live 00:41 IST,FLUOROCHEM.NS,Gujarat Fluorochemicals Limited,07 Dec 2026,4715.14,5290.0,2026-12-07,12.19,OVER,False,
+2026-11-17,17:59,Live 23:21 IST,RUBICON.NS,Rubicon Research Limited,08 Dec 2026,1675.9,1970.0,2026-12-08,17.55,OVER,False,

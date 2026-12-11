@@ -266,12 +266,6 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-03,12:00,Live 17:21 IST,STLTECH.NS,Sterlite Technologies Limited,04 Dec 2026,671.02
 2026-12-04,06:30,Live 11:51 IST,CGCL.NS,Capri Global Capital Limited,22 Jan 2027,208.92
 2026-12-08,21:39,Live 02:59 IST,TATACAP.NS,Tata Capital Limited,10 Dec 2026,335.24
-2026-12-09,22:35,Live 03:58 IST,ICICIPRULI.NS,ICICI Life Insurance Ltd,10 Dec 2026,465.02
-2026-12-09,22:35,Live 03:58 IST,CONFIPET.NS,Confidence Petroleum India Limited,18 Dec 2026,63.37
-2026-12-09,22:35,Live 03:58 IST,MSTCLTD.NS,MSTC Limited,09 Dec 2026,642.66
-2026-12-09,22:35,Live 03:58 IST,BALAMINES.NS,Balaji Amines Limited,16 Feb 2027,1861.25
-2026-12-09,22:35,Live 03:58 IST,VARROC.NS,Varroc Engineering Limited,09 Dec 2026,834.24
-2026-12-09,22:35,Live 03:58 IST,MARKSANS.NS,Marksans Pharma Limited,10 Dec 2026,280.81
 2026-12-09,23:50,Live 05:11 IST,CARBORUNIV.NS,Carborundum Universal Limited,15 Feb 2027,996.81
 2026-12-10,00:27,Live 05:45 IST,TMCV.NS,Tata Motors Limited,14 Dec 2026,418.38
 2026-12-10,00:27,Live 05:45 IST,LLOYDSME.NS,Lloyds Metals and Energy Limited,10 Dec 2026,1559.49
@@ -280,11 +274,8 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-10,00:27,Live 05:45 IST,ENGINERSIN.NS,Engineers India Limited,01 Jan 2027,299.95
 2026-12-10,21:33,Live 02:52 IST,MEDANTA.NS,Global Health Limited,27 Jan 2027,1489.88
 2026-12-10,23:26,Live 04:47 IST,VAML.NS,Vedanta Aluminium Metal Limited,21 Dec 2026,383.82
-2026-12-10,23:26,Live 04:47 IST,AARTIIND.NS,Aarti Industries Limited,10 Dec 2026,454.8
-2026-12-10,23:26,Live 04:47 IST,JINDALSAW.NS,Jindal Saw Limited,04 Jan 2027,239.27
 2026-12-10,23:26,Live 04:47 IST,EMMVEE.NS,Emmvee Photovoltaic Power Limited,04 Feb 2027,257.21
 2026-12-10,23:26,Live 04:47 IST,ICICIAMC.NS,ICICI Prudential Asset Management Company Limited,10 Dec 2026,2870.06
-2026-12-10,23:26,Live 04:47 IST,APLAPOLLO.NS,APL Apollo Tubes Limited,10 Dec 2026,1613.9
 2026-12-10,23:26,Live 04:47 IST,JSWCEMENT.NS,JSW Cement Limited,10 Dec 2026,126.77
 2026-12-10,23:26,Live 04:47 IST,ANTHEM.NS,Anthem Biosciences Limited,10 Dec 2026,1041.71
 2026-12-10,23:26,Live 04:47 IST,LGEINDIA.NS,LG Electronics India Limited,29 Jan 2027,1738.24
@@ -292,9 +283,19 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-10,23:26,Live 04:47 IST,ITCHOTELS.NS,ITC Hotels Limited,28 Dec 2026,198.29
 2026-12-10,23:26,Live 04:47 IST,IGIL.NS,International Gemological Institute Limited,22 Dec 2026,485.2
 2026-12-10,23:26,Live 04:47 IST,BELRISE.NS,Belrise Industries Limited,25 Jan 2027,233.32
-2026-12-10,23:26,Live 04:47 IST,EMCURE.NS,Emcure Pharmaceuticals Limited,11 Dec 2026,2197.48
 2026-12-10,23:26,Live 04:47 IST,ACE.NS,Action Construction Equipment Limited,26 Jan 2027,1313.12
 2026-12-10,23:26,Live 04:47 IST,VIJAYA.NS,Vijaya Diagnostic Centre Limited,28 Dec 2026,1596.8
 2026-12-10,23:26,Live 04:47 IST,LENSKART.NS,Lenskart Solutions Limited,10 Dec 2026,714.91
 2026-12-10,23:26,Live 04:47 IST,JSWINFRA.NS,JSW Infrastructure Limited,17 Feb 2027,342.76
 2026-12-10,23:26,Live 04:47 IST,INOXINDIA.NS,INOX India Limited,17 Feb 2027,2336.12
+2026-12-11,00:19,Live 05:43 IST,JINDALSAW.NS,Jindal Saw Limited,04 Jan 2027,239.68
+2026-12-11,00:19,Live 05:43 IST,AARTIIND.NS,Aarti Industries Limited,10 Dec 2026,454.8
+2026-12-11,00:19,Live 05:43 IST,ICICIPRULI.NS,ICICI Life Insurance Ltd,10 Dec 2026,460.4
+2026-12-11,00:19,Live 05:43 IST,CONFIPET.NS,Confidence Petroleum India Limited,18 Dec 2026,63.44
+2026-12-11,00:19,Live 05:43 IST,MSTCLTD.NS,MSTC Limited,01 Jan 2027,640.13
+2026-12-11,00:19,Live 05:43 IST,APLAPOLLO.NS,APL Apollo Tubes Limited,10 Dec 2026,1613.9
+2026-12-11,00:19,Live 05:43 IST,BALAMINES.NS,Balaji Amines Limited,17 Feb 2027,1837.47
+2026-12-11,00:19,Live 05:43 IST,EMCURE.NS,Emcure Pharmaceuticals Limited,11 Dec 2026,2197.48
+2026-12-11,00:19,Live 05:43 IST,VARROC.NS,Varroc Engineering Limited,10 Dec 2026,832.08
+2026-12-11,00:19,Live 05:43 IST,MARKSANS.NS,Marksans Pharma Limited,10 Dec 2026,277.82
+2026-12-11,00:19,Live 05:43 IST,UNIPARTS.NS,Uniparts India Limited,27 Jan 2027,724.6

@@ -1,11 +1,7 @@
 Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy_Price,Actual_Open,Actual_Price_Date,Error_Pct,Direction,Within_Threshold,Note
-2026-06-18,12:46,Live 18:06 IST,GALLANTT.NS,Gallantt Ispat Limited,19 Jun 2026,739.61,742.5,2026-06-19,0.39,OVER,True,
 2026-06-19,13:08,Live 18:27 IST,CPPLUS.NS,ADITYA INFOTECH LIMITED,22 Jun 2026,3645.28,3670.0,2026-06-22,0.68,OVER,True,
-2026-06-18,12:46,Live 18:06 IST,AUROPHARMA.NS,Aurobindo Pharma Limited,23 Jun 2026,1442.91,1492.2,2026-06-23,3.42,OVER,False,
-2026-06-17,13:10,Live 18:29 IST,STARHEALTH.NS,Star Health and Allied Insurance Company Limited,24 Jun 2026,532.77,578.55,2026-06-24,8.59,OVER,False,
 2026-06-23,12:31,Live 17:49 IST,GALLANTT.NS,Gallantt Ispat Limited,24 Jun 2026,738.45,732.2,2026-06-24,-0.85,UNDER,True,
 2026-06-24,12:15,Live 17:34 IST,KIRLOSENG.NS,Kirloskar Oil Engines Limited,25 Jun 2026,2571.67,2560.0,2026-06-25,-0.45,UNDER,True,
-2026-06-17,13:10,Live 18:29 IST,IKS.NS,INVENTURUS KNOWLEDGE SO L,26 Jun 2026,1633.7,1710.0,2026-06-29,4.67,OVER,False,Checked on 2026-06-29 (next trading day after 26 Jun 2026)
 2026-06-25,08:48,Live 14:08 IST,USHAMART.NS,Usha Martin Limited,26 Jun 2026,467.95,478.0,2026-06-29,2.15,OVER,True,Checked on 2026-06-29 (next trading day after 26 Jun 2026)
 2026-06-23,07:44,Daily 2026-06-23,GLAND.NS,Gland Pharma Limited,30 Jun 2026,2197.25,2390.0,2026-06-30,8.77,OVER,False,
 2026-06-29,14:02,Live 19:19 IST,LALPATHLAB.NS,Dr. Lal PathLabs Limited,30 Jun 2026,1646.44,1649.9,2026-06-30,0.21,OVER,True,
@@ -480,3 +476,6 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-10,00:27,Live 05:45 IST,TMCV.NS,Tata Motors Limited,14 Dec 2026,418.38,426.35,2026-12-14,1.9,OVER,True,
 2026-12-14,20:13,Daily 2026-12-14,EMCURE.NS,Emcure Pharmaceuticals Limited,14 Dec 2026,2174.95,2170.0,2026-12-14,-0.23,UNDER,True,
 2026-12-14,20:13,Daily 2026-12-14,LENSKART.NS,Lenskart Solutions Limited,14 Dec 2026,715.21,717.6,2026-12-14,0.33,OVER,True,
+2026-10-27,15:40,Live 20:57 IST,SONACOMS.NS,Sona BLW Precision Forgings Limited,16 Dec 2026,848.55,1000.0,2026-12-15,17.85,OVER,False,Checked on 2026-12-15 (next trading day after 16 Dec 2026)
+2026-12-16,00:04,Daily 2026-12-15,SUNTV.NS,Sun TV Network Limited,15 Dec 2026,589.71,596.0,2026-12-15,1.07,OVER,True,
+2026-12-16,00:04,Daily 2026-12-15,LENSKART.NS,Lenskart Solutions Limited,15 Dec 2026,713.59,716.0,2026-12-15,0.34,OVER,True,

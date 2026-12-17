@@ -1,5 +1,4 @@
 Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy_Price,Actual_Open,Actual_Price_Date,Error_Pct,Direction,Within_Threshold,Note
-2026-06-19,13:08,Live 18:27 IST,CPPLUS.NS,ADITYA INFOTECH LIMITED,22 Jun 2026,3645.28,3670.0,2026-06-22,0.68,OVER,True,
 2026-06-23,12:31,Live 17:49 IST,GALLANTT.NS,Gallantt Ispat Limited,24 Jun 2026,738.45,732.2,2026-06-24,-0.85,UNDER,True,
 2026-06-24,12:15,Live 17:34 IST,KIRLOSENG.NS,Kirloskar Oil Engines Limited,25 Jun 2026,2571.67,2560.0,2026-06-25,-0.45,UNDER,True,
 2026-06-25,08:48,Live 14:08 IST,USHAMART.NS,Usha Martin Limited,26 Jun 2026,467.95,478.0,2026-06-29,2.15,OVER,True,Checked on 2026-06-29 (next trading day after 26 Jun 2026)
@@ -479,3 +478,6 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-10-27,15:40,Live 20:57 IST,SONACOMS.NS,Sona BLW Precision Forgings Limited,16 Dec 2026,848.55,1000.0,2026-12-15,17.85,OVER,False,Checked on 2026-12-15 (next trading day after 16 Dec 2026)
 2026-12-16,00:04,Daily 2026-12-15,SUNTV.NS,Sun TV Network Limited,15 Dec 2026,589.71,596.0,2026-12-15,1.07,OVER,True,
 2026-12-16,00:04,Daily 2026-12-15,LENSKART.NS,Lenskart Solutions Limited,15 Dec 2026,713.59,716.0,2026-12-15,0.34,OVER,True,
+2026-12-16,19:39,Live 01:02 IST,SUNTV.NS,Sun TV Network Limited,16 Dec 2026,582.5,583.0,2026-12-16,0.09,OVER,True,
+2026-12-16,19:39,Live 01:02 IST,ICICIAMC.NS,ICICI Prudential Asset Management Company Limited,17 Dec 2026,2872.61,2840.0,2026-12-17,-1.14,UNDER,True,
+2026-12-16,19:39,Live 01:02 IST,LENSKART.NS,Lenskart Solutions Limited,17 Dec 2026,727.26,720.55,2026-12-17,-0.92,UNDER,True,

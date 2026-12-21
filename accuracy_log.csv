@@ -1,8 +1,6 @@
 Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy_Price,Actual_Open,Actual_Price_Date,Error_Pct,Direction,Within_Threshold,Note
-2026-06-23,12:31,Live 17:49 IST,GALLANTT.NS,Gallantt Ispat Limited,24 Jun 2026,738.45,732.2,2026-06-24,-0.85,UNDER,True,
 2026-06-24,12:15,Live 17:34 IST,KIRLOSENG.NS,Kirloskar Oil Engines Limited,25 Jun 2026,2571.67,2560.0,2026-06-25,-0.45,UNDER,True,
 2026-06-25,08:48,Live 14:08 IST,USHAMART.NS,Usha Martin Limited,26 Jun 2026,467.95,478.0,2026-06-29,2.15,OVER,True,Checked on 2026-06-29 (next trading day after 26 Jun 2026)
-2026-06-23,07:44,Daily 2026-06-23,GLAND.NS,Gland Pharma Limited,30 Jun 2026,2197.25,2390.0,2026-06-30,8.77,OVER,False,
 2026-06-29,14:02,Live 19:19 IST,LALPATHLAB.NS,Dr. Lal PathLabs Limited,30 Jun 2026,1646.44,1649.9,2026-06-30,0.21,OVER,True,
 2026-06-24,12:15,Live 17:34 IST,NATCOPHARM.NS,NATCO Pharma Limited,01 Jul 2026,890.92,939.8,2026-07-01,5.49,OVER,False,
 2026-06-29,08:54,Daily 2026-06-29,ICICIAMC.NS,ICICI PRUDENTIAL AMC LTD,01 Jul 2026,3257.97,3313.9,2026-07-01,1.72,OVER,True,
@@ -486,3 +484,6 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-17,16:02,Live 21:26 IST,ANTHEM.NS,Anthem Biosciences Limited,18 Dec 2026,1036.01,1033.0,2026-12-18,-0.29,UNDER,True,
 2026-12-17,16:02,Live 21:26 IST,ICICIAMC.NS,ICICI Prudential Asset Management Company Limited,18 Dec 2026,2862.46,2851.3,2026-12-18,-0.39,UNDER,True,
 2026-12-17,16:02,Live 21:26 IST,LENSKART.NS,Lenskart Solutions Limited,18 Dec 2026,728.03,724.9,2026-12-18,-0.43,UNDER,True,
+2026-11-03,16:39,Live 22:00 IST,SOLARINDS.NS,Solar Industries India Limited,21 Dec 2026,19514.48,19870.0,2026-12-21,1.82,OVER,True,
+2026-12-18,16:03,Live 21:22 IST,VAML.NS,Vedanta Aluminium Metal Limited,21 Dec 2026,348.4,353.0,2026-12-21,1.32,OVER,True,
+2026-12-18,16:03,Live 21:22 IST,ICICIAMC.NS,ICICI Prudential Asset Management Company Limited,21 Dec 2026,2897.09,2895.1,2026-12-21,-0.07,UNDER,True,

@@ -279,25 +279,25 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-22,15:08,Live 20:30 IST,INDHOTEL.NS,The Indian Hotels Company Limited,23 Dec 2026,889.55
 2026-12-22,17:11,Live 22:31 IST,CGCL.NS,Capri Global Capital Limited,01 Mar 2027,194.8
 2026-12-22,17:11,Live 22:31 IST,BALRAMCHIN.NS,Balrampur Chini Mills Limited,29 Jan 2027,626.79
-2026-12-23,12:48,Live 18:11 IST,CARBORUNIV.NS,Carborundum Universal Limited,24 Feb 2027,1006.63
-2026-12-23,16:05,Live 21:28 IST,JSWCEMENT.NS,JSW Cement Limited,04 Jan 2027,123.85
-2026-12-23,16:05,Live 21:28 IST,AARTIIND.NS,Aarti Industries Limited,30 Dec 2026,446.79
-2026-12-23,16:05,Live 21:28 IST,EMMVEE.NS,Emmvee Photovoltaic Power Limited,24 Dec 2026,236.09
 2026-12-23,16:05,Live 21:28 IST,RRKABEL.NS,R R Kabel Limited,24 Dec 2026,1571.4
-2026-12-23,16:05,Live 21:28 IST,SUNTV.NS,Sun TV Network Limited,04 Jan 2027,558.13
-2026-12-23,16:05,Live 21:28 IST,FINCABLES.NS,Finolex Cables Limited,04 Jan 2027,1014.14
-2026-12-23,16:05,Live 21:28 IST,LGEINDIA.NS,LG Electronics India Limited,22 Jan 2027,1639.62
-2026-12-23,16:05,Live 21:28 IST,IDEA.NS,Vodafone Idea Limited,04 Jan 2027,10.84
-2026-12-23,16:05,Live 21:28 IST,ITCHOTELS.NS,ITC Hotels Limited,24 Dec 2026,197.68
-2026-12-23,16:05,Live 21:28 IST,GLAXO.NS,GlaxoSmithKline Pharmaceuticals Limited,18 Jan 2027,2717.02
-2026-12-23,16:05,Live 21:28 IST,ANTHEM.NS,Anthem Biosciences Limited,24 Dec 2026,1069.65
-2026-12-23,16:05,Live 21:28 IST,JSWINFRA.NS,JSW Infrastructure Limited,01 Feb 2027,322.64
-2026-12-23,16:05,Live 21:28 IST,IGIL.NS,International Gemological Institute Limited,28 Dec 2026,474.06
-2026-12-23,16:05,Live 21:28 IST,ENRIN.NS,Siemens Energy India Limited,05 Feb 2027,3324.81
-2026-12-23,16:05,Live 21:28 IST,STLTECH.NS,Sterlite Technologies Limited,24 Dec 2026,561.46
-2026-12-23,16:05,Live 21:28 IST,ACE.NS,Action Construction Equipment Limited,26 Jan 2027,1313.95
-2026-12-23,16:05,Live 21:28 IST,MEDANTA.NS,Global Health Limited,01 Feb 2027,1563.56
 2026-12-23,16:05,Live 21:28 IST,BELRISE.NS,Belrise Industries Limited,26 Feb 2027,279.98
-2026-12-23,16:05,Live 21:28 IST,VIJAYA.NS,Vijaya Diagnostic Centre Limited,24 Dec 2026,1564.29
-2026-12-23,16:05,Live 21:28 IST,EMCURE.NS,Emcure Pharmaceuticals Limited,23 Feb 2027,2259.21
-2026-12-23,16:05,Live 21:28 IST,ENGINERSIN.NS,Engineers India Limited,01 Feb 2027,321.41
+2026-12-23,17:01,Live 22:17 IST,JSWCEMENT.NS,JSW Cement Limited,04 Jan 2027,123.85
+2026-12-23,17:01,Live 22:17 IST,SUNTV.NS,Sun TV Network Limited,04 Jan 2027,558.14
+2026-12-23,17:01,Live 22:17 IST,AARTIIND.NS,Aarti Industries Limited,30 Dec 2026,446.79
+2026-12-23,17:01,Live 22:17 IST,EMMVEE.NS,Emmvee Photovoltaic Power Limited,24 Dec 2026,236.09
+2026-12-23,17:01,Live 22:17 IST,FINCABLES.NS,Finolex Cables Limited,04 Jan 2027,1014.13
+2026-12-23,17:01,Live 22:17 IST,LGEINDIA.NS,LG Electronics India Limited,22 Jan 2027,1639.62
+2026-12-23,17:01,Live 22:17 IST,IDEA.NS,Vodafone Idea Limited,04 Jan 2027,10.84
+2026-12-23,17:01,Live 22:17 IST,ITCHOTELS.NS,ITC Hotels Limited,24 Dec 2026,197.68
+2026-12-23,17:01,Live 22:17 IST,GLAXO.NS,GlaxoSmithKline Pharmaceuticals Limited,31 Dec 2026,2725.53
+2026-12-23,17:01,Live 22:17 IST,ANTHEM.NS,Anthem Biosciences Limited,24 Dec 2026,1069.65
+2026-12-23,17:01,Live 22:17 IST,JSWINFRA.NS,JSW Infrastructure Limited,01 Feb 2027,322.65
+2026-12-23,17:01,Live 22:17 IST,IGIL.NS,International Gemological Institute Limited,28 Dec 2026,474.06
+2026-12-23,17:01,Live 22:17 IST,ENRIN.NS,Siemens Energy India Limited,05 Feb 2027,3324.81
+2026-12-23,17:01,Live 22:17 IST,CARBORUNIV.NS,Carborundum Universal Limited,24 Feb 2027,1006.14
+2026-12-23,17:01,Live 22:17 IST,STLTECH.NS,Sterlite Technologies Limited,24 Dec 2026,561.46
+2026-12-23,17:01,Live 22:17 IST,ACE.NS,Action Construction Equipment Limited,26 Jan 2027,1313.95
+2026-12-23,17:01,Live 22:17 IST,MEDANTA.NS,Global Health Limited,02 Feb 2027,1561.98
+2026-12-23,17:01,Live 22:17 IST,VIJAYA.NS,Vijaya Diagnostic Centre Limited,24 Dec 2026,1564.29
+2026-12-23,17:01,Live 22:17 IST,EMCURE.NS,Emcure Pharmaceuticals Limited,23 Feb 2027,2259.21
+2026-12-23,17:01,Live 22:17 IST,ENGINERSIN.NS,Engineers India Limited,01 Feb 2027,321.41

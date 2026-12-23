@@ -1,5 +1,4 @@
 Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy_Price,Actual_Open,Actual_Price_Date,Error_Pct,Direction,Within_Threshold,Note
-2026-06-25,08:48,Live 14:08 IST,USHAMART.NS,Usha Martin Limited,26 Jun 2026,467.95,478.0,2026-06-29,2.15,OVER,True,Checked on 2026-06-29 (next trading day after 26 Jun 2026)
 2026-06-29,14:02,Live 19:19 IST,LALPATHLAB.NS,Dr. Lal PathLabs Limited,30 Jun 2026,1646.44,1649.9,2026-06-30,0.21,OVER,True,
 2026-06-29,08:54,Daily 2026-06-29,ICICIAMC.NS,ICICI PRUDENTIAL AMC LTD,01 Jul 2026,3257.97,3313.9,2026-07-01,1.72,OVER,True,
 2026-06-29,09:29,Live 14:50 IST,ONGC.NS,Oil and Natural Gas Corporation Limited,01 Jul 2026,230.96,235.7,2026-07-01,2.05,OVER,True,
@@ -490,3 +489,6 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-21,19:30,Live 00:46 IST,VAML.NS,Vedanta Aluminium Metal Limited,21 Dec 2026,348.4,353.0,2026-12-21,1.32,OVER,True,
 2026-12-21,19:30,Live 00:46 IST,ICICIAMC.NS,ICICI Prudential Asset Management Company Limited,21 Dec 2026,2897.09,2895.1,2026-12-21,-0.07,UNDER,True,
 2026-12-21,19:30,Live 00:46 IST,LENSKART.NS,Lenskart Solutions Limited,21 Dec 2026,730.18,725.0,2026-12-21,-0.71,UNDER,True,
+2026-10-23,14:31,Live 19:49 IST,ATHERENERG.NS,Ather Energy Limited,23 Dec 2026,1360.45,2161.3,2026-12-23,58.87,OVER,False,
+2026-12-21,18:21,Live 23:41 IST,PETRONET.NS,Petronet LNG Limited,23 Dec 2026,332.73,335.0,2026-12-23,0.68,OVER,True,
+2026-12-22,15:08,Live 20:30 IST,INDHOTEL.NS,The Indian Hotels Company Limited,23 Dec 2026,889.55,881.3,2026-12-23,-0.93,UNDER,True,

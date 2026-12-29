@@ -281,25 +281,25 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-23,17:01,Live 22:17 IST,ENGINERSIN.NS,Engineers India Limited,01 Feb 2027,321.41
 2026-12-24,15:19,Live 20:40 IST,CARBORUNIV.NS,Carborundum Universal Limited,04 Mar 2027,995.2
 2026-12-28,18:21,Live 23:45 IST,BOSCHLTD.NS,Bosch Limited,01 Feb 2027,2750.42
-2026-12-28,18:21,Live 23:45 IST,VIJAYA.NS,Vijaya Diagnostic Centre Limited,29 Dec 2026,1569.94
 2026-12-28,20:23,Live 01:43 IST,RRKABEL.NS,R R Kabel Limited,25 Dec 2026,1552.95
 2026-12-28,20:23,Live 01:43 IST,LGEINDIA.NS,LG Electronics India Limited,25 Jan 2027,1644.46
 2026-12-29,15:28,Live 20:48 IST,PETRONET.NS,Petronet LNG Limited,05 Jan 2027,342.7
-2026-12-29,15:59,Live 21:17 IST,CMPDI.NS,Central Mine Planning & Design Institute Limited,02 Mar 2027,211.54
-2026-12-29,15:59,Live 21:17 IST,SUNTV.NS,Sun TV Network Limited,05 Jan 2027,538.93
-2026-12-29,15:59,Live 21:17 IST,JSWCEMENT.NS,JSW Cement Limited,05 Jan 2027,123.44
-2026-12-29,15:59,Live 21:17 IST,AARTIIND.NS,Aarti Industries Limited,31 Dec 2026,444.77
-2026-12-29,15:59,Live 21:17 IST,EMMVEE.NS,Emmvee Photovoltaic Power Limited,06 Jan 2027,230.39
-2026-12-29,15:59,Live 21:17 IST,FINCABLES.NS,Finolex Cables Limited,05 Jan 2027,994.06
-2026-12-29,15:59,Live 21:17 IST,IDEA.NS,Vodafone Idea Limited,05 Jan 2027,10.54
-2026-12-29,15:59,Live 21:17 IST,ITCHOTELS.NS,ITC Hotels Limited,30 Dec 2026,197.76
-2026-12-29,15:59,Live 21:17 IST,ANTHEM.NS,Anthem Biosciences Limited,30 Dec 2026,1069.55
-2026-12-29,15:59,Live 21:17 IST,JSWINFRA.NS,JSW Infrastructure Limited,02 Feb 2027,321.63
-2026-12-29,15:59,Live 21:17 IST,GLAXO.NS,GlaxoSmithKline Pharmaceuticals Limited,01 Feb 2027,2866.3
-2026-12-29,15:59,Live 21:17 IST,IGIL.NS,International Gemological Institute Limited,30 Dec 2026,458.89
-2026-12-29,15:59,Live 21:17 IST,ENRIN.NS,Siemens Energy India Limited,29 Jan 2027,3318.19
-2026-12-29,15:59,Live 21:17 IST,ACE.NS,Action Construction Equipment Limited,27 Jan 2027,1320.85
-2026-12-29,15:59,Live 21:17 IST,STLTECH.NS,Sterlite Technologies Limited,30 Dec 2026,588.63
-2026-12-29,15:59,Live 21:17 IST,EMCURE.NS,Emcure Pharmaceuticals Limited,01 Mar 2027,2208.85
-2026-12-29,15:59,Live 21:17 IST,MEDANTA.NS,Global Health Limited,03 Feb 2027,1589.72
-2026-12-29,15:59,Live 21:17 IST,BELRISE.NS,Belrise Industries Limited,04 Feb 2027,284.24
+2026-12-29,16:11,Live 21:31 IST,CMPDI.NS,Central Mine Planning & Design Institute Limited,02 Mar 2027,211.54
+2026-12-29,16:11,Live 21:31 IST,JSWCEMENT.NS,JSW Cement Limited,05 Jan 2027,123.44
+2026-12-29,16:11,Live 21:31 IST,AARTIIND.NS,Aarti Industries Limited,31 Dec 2026,444.77
+2026-12-29,16:11,Live 21:31 IST,SUNTV.NS,Sun TV Network Limited,05 Jan 2027,538.93
+2026-12-29,16:11,Live 21:31 IST,EMMVEE.NS,Emmvee Photovoltaic Power Limited,06 Jan 2027,230.39
+2026-12-29,16:11,Live 21:31 IST,FINCABLES.NS,Finolex Cables Limited,05 Jan 2027,994.04
+2026-12-29,16:11,Live 21:31 IST,IDEA.NS,Vodafone Idea Limited,05 Jan 2027,10.54
+2026-12-29,16:11,Live 21:31 IST,ITCHOTELS.NS,ITC Hotels Limited,30 Dec 2026,197.76
+2026-12-29,16:11,Live 21:31 IST,ANTHEM.NS,Anthem Biosciences Limited,30 Dec 2026,1069.55
+2026-12-29,16:11,Live 21:31 IST,JSWINFRA.NS,JSW Infrastructure Limited,02 Feb 2027,321.63
+2026-12-29,16:11,Live 21:31 IST,GLAXO.NS,GlaxoSmithKline Pharmaceuticals Limited,01 Feb 2027,2866.33
+2026-12-29,16:11,Live 21:31 IST,IGIL.NS,International Gemological Institute Limited,30 Dec 2026,458.89
+2026-12-29,16:11,Live 21:31 IST,ENRIN.NS,Siemens Energy India Limited,29 Jan 2027,3318.19
+2026-12-29,16:11,Live 21:31 IST,ACE.NS,Action Construction Equipment Limited,27 Jan 2027,1320.85
+2026-12-29,16:11,Live 21:31 IST,STLTECH.NS,Sterlite Technologies Limited,30 Dec 2026,588.63
+2026-12-29,16:11,Live 21:31 IST,EMCURE.NS,Emcure Pharmaceuticals Limited,01 Mar 2027,2208.85
+2026-12-29,16:11,Live 21:31 IST,BELRISE.NS,Belrise Industries Limited,04 Feb 2027,284.24
+2026-12-29,16:11,Live 21:31 IST,MEDANTA.NS,Global Health Limited,03 Feb 2027,1589.92
+2026-12-29,16:11,Live 21:31 IST,VIJAYA.NS,Vijaya Diagnostic Centre Limited,05 Jan 2027,1557.62

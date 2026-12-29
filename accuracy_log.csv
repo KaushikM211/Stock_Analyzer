@@ -1,7 +1,5 @@
 Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy_Price,Actual_Open,Actual_Price_Date,Error_Pct,Direction,Within_Threshold,Note
-2026-07-01,12:29,Live 17:49 IST,ABDL.NS,ALLIED BLEND N DISTILS L,02 Jul 2026,670.58,673.1,2026-07-02,0.38,OVER,True,
 2026-07-02,12:00,Live 17:21 IST,ABDL.NS,ALLIED BLEND N DISTILS L,03 Jul 2026,673.77,674.95,2026-07-03,0.18,OVER,True,
-2026-07-01,12:29,Live 17:49 IST,SONACOMS.NS,Sona BLW Precision Forgings Limited,06 Jul 2026,619.16,660.05,2026-07-06,6.6,OVER,False,
 2026-07-03,09:53,Live 15:11 IST,LALPATHLAB.NS,Dr. Lal PathLabs Limited,06 Jul 2026,1645.49,1641.1,2026-07-06,-0.27,UNDER,True,
 2026-07-06,12:36,Live 17:56 IST,ASIANPAINT.NS,Asian Paints Limited,07 Jul 2026,2757.95,2750.0,2026-07-07,-0.29,UNDER,True,
 2026-07-06,13:13,Live 18:32 IST,ABDL.NS,ALLIED BLEND N DISTILS L,07 Jul 2026,702.95,708.7,2026-07-07,0.82,OVER,True,
@@ -491,3 +489,5 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-16,19:39,Live 01:02 IST,APLAPOLLO.NS,APL Apollo Tubes Limited,25 Dec 2026,1588.9,1602.0,2026-12-28,0.82,OVER,True,Checked on 2026-12-28 (next trading day after 25 Dec 2026)
 2026-12-18,10:11,Daily 2026-12-18,RAYMOND.NS,Raymond Limited,25 Dec 2026,1112.28,1065.0,2026-12-28,-4.25,UNDER,False,Checked on 2026-12-28 (next trading day after 25 Dec 2026)
 2026-12-24,16:49,Live 22:11 IST,RRKABEL.NS,R R Kabel Limited,25 Dec 2026,1553.0,1553.1,2026-12-28,0.01,OVER,True,Checked on 2026-12-28 (next trading day after 25 Dec 2026)
+2026-12-28,18:21,Live 23:45 IST,VIJAYA.NS,Vijaya Diagnostic Centre Limited,29 Dec 2026,1569.94,1555.0,2026-12-29,-0.95,UNDER,True,
+2026-12-28,20:23,Live 01:43 IST,RRKABEL.NS,R R Kabel Limited,25 Dec 2026,1552.95,1553.1,2026-12-28,0.01,OVER,True,Checked on 2026-12-28 (next trading day after 25 Dec 2026)

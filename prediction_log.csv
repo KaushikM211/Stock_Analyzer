@@ -264,8 +264,6 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-16,19:39,Live 01:02 IST,INOXINDIA.NS,INOX India Limited,17 Feb 2027,2359.97
 2026-12-18,10:11,Daily 2026-12-18,ICICIPRULI.NS,ICICI Life Insurance Ltd,08 Jan 2027,454.98
 2026-12-18,10:11,Daily 2026-12-18,CONFIPET.NS,Confidence Petroleum India Limited,24 Dec 2026,58.2
-2026-12-18,10:11,Daily 2026-12-18,VARROC.NS,Varroc Engineering Limited,22 Dec 2026,780.9
-2026-12-18,10:11,Daily 2026-12-18,UNIPARTS.NS,Uniparts India Limited,22 Dec 2026,648.23
 2026-12-21,18:21,Live 23:41 IST,HONASA.NS,Honasa Consumer Limited,02 Feb 2027,554.96
 2026-12-21,19:30,Live 00:46 IST,VAML.NS,Vedanta Aluminium Metal Limited,21 Dec 2026,348.4
 2026-12-21,19:30,Live 00:46 IST,ICICIAMC.NS,ICICI Prudential Asset Management Company Limited,21 Dec 2026,2897.09
@@ -296,12 +294,14 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-30,12:30,Live 17:51 IST,VIJAYA.NS,Vijaya Diagnostic Centre Limited,05 Jan 2027,1534.66
 2026-12-30,12:30,Live 17:51 IST,MEDANTA.NS,Global Health Limited,02 Feb 2027,1581.48
 2026-12-30,12:30,Live 17:51 IST,TENNIND.NS,Tenneco Clean Air India Limited,31 Dec 2026,518.26
-2026-12-30,13:16,Live 18:41 IST,MSTCLTD.NS,MSTC Limited,04 Jan 2027,572.96
-2026-12-30,13:16,Live 18:41 IST,SUNTV.NS,Sun TV Network Limited,05 Jan 2027,555.54
-2026-12-30,13:16,Live 18:41 IST,AARTIIND.NS,Aarti Industries Limited,31 Dec 2026,435.04
-2026-12-30,13:16,Live 18:41 IST,RAYMOND.NS,Raymond Limited,04 Jan 2027,1091.57
-2026-12-30,13:16,Live 18:41 IST,KOLTEPATIL.NS,Kolte-Patil Developers Limited,05 Jan 2027,407.97
-2026-12-30,13:16,Live 18:41 IST,MIDHANI.NS,Mishra Dhatu Nigam Limited,03 Mar 2027,368.78
-2026-12-30,13:16,Live 18:41 IST,MARKSANS.NS,Marksans Pharma Limited,08 Mar 2027,264.63
-2026-12-30,13:16,Live 18:41 IST,EMCURE.NS,Emcure Pharmaceuticals Limited,26 Feb 2027,2206.68
-2026-12-30,13:16,Live 18:41 IST,HAL.NS,Hindustan Aeronautics Limited,17 Feb 2027,5214.81
+2026-12-30,14:42,Live 20:07 IST,MSTCLTD.NS,MSTC Limited,04 Jan 2027,573.0
+2026-12-30,14:42,Live 20:07 IST,SUNTV.NS,Sun TV Network Limited,05 Jan 2027,555.54
+2026-12-30,14:42,Live 20:07 IST,RAYMOND.NS,Raymond Limited,04 Jan 2027,1091.57
+2026-12-30,14:42,Live 20:07 IST,AARTIIND.NS,Aarti Industries Limited,31 Dec 2026,435.04
+2026-12-30,14:42,Live 20:07 IST,KOLTEPATIL.NS,Kolte-Patil Developers Limited,05 Jan 2027,407.97
+2026-12-30,14:42,Live 20:07 IST,MIDHANI.NS,Mishra Dhatu Nigam Limited,03 Mar 2027,368.85
+2026-12-30,14:42,Live 20:07 IST,VARROC.NS,Varroc Engineering Limited,10 Mar 2027,771.89
+2026-12-30,14:42,Live 20:07 IST,UNIPARTS.NS,Uniparts India Limited,31 Dec 2026,630.11
+2026-12-30,14:42,Live 20:07 IST,MARKSANS.NS,Marksans Pharma Limited,08 Mar 2027,264.76
+2026-12-30,14:42,Live 20:07 IST,EMCURE.NS,Emcure Pharmaceuticals Limited,26 Feb 2027,2209.29
+2026-12-30,14:42,Live 20:07 IST,HAL.NS,Hindustan Aeronautics Limited,18 Feb 2027,5218.66

@@ -1,5 +1,4 @@
 Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy_Price,Actual_Open,Actual_Price_Date,Error_Pct,Direction,Within_Threshold,Note
-2026-07-02,12:00,Live 17:21 IST,ABDL.NS,ALLIED BLEND N DISTILS L,03 Jul 2026,673.77,674.95,2026-07-03,0.18,OVER,True,
 2026-07-03,09:53,Live 15:11 IST,LALPATHLAB.NS,Dr. Lal PathLabs Limited,06 Jul 2026,1645.49,1641.1,2026-07-06,-0.27,UNDER,True,
 2026-07-06,12:36,Live 17:56 IST,ASIANPAINT.NS,Asian Paints Limited,07 Jul 2026,2757.95,2750.0,2026-07-07,-0.29,UNDER,True,
 2026-07-06,13:13,Live 18:32 IST,ABDL.NS,ALLIED BLEND N DISTILS L,07 Jul 2026,702.95,708.7,2026-07-07,0.82,OVER,True,
@@ -491,3 +490,4 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-24,16:49,Live 22:11 IST,RRKABEL.NS,R R Kabel Limited,25 Dec 2026,1553.0,1553.1,2026-12-28,0.01,OVER,True,Checked on 2026-12-28 (next trading day after 25 Dec 2026)
 2026-12-28,18:21,Live 23:45 IST,VIJAYA.NS,Vijaya Diagnostic Centre Limited,29 Dec 2026,1569.94,1555.0,2026-12-29,-0.95,UNDER,True,
 2026-12-28,20:23,Live 01:43 IST,RRKABEL.NS,R R Kabel Limited,25 Dec 2026,1552.95,1553.1,2026-12-28,0.01,OVER,True,Checked on 2026-12-28 (next trading day after 25 Dec 2026)
+2026-12-29,17:37,Live 22:57 IST,STLTECH.NS,Sterlite Technologies Limited,30 Dec 2026,588.63,580.0,2026-12-30,-1.47,UNDER,True,

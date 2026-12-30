@@ -262,13 +262,10 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-14,20:13,Daily 2026-12-14,JINDALSAW.NS,Jindal Saw Limited,04 Jan 2027,235.68
 2026-12-16,19:39,Live 01:02 IST,APLAPOLLO.NS,APL Apollo Tubes Limited,25 Dec 2026,1588.9
 2026-12-16,19:39,Live 01:02 IST,INOXINDIA.NS,INOX India Limited,17 Feb 2027,2359.97
-2026-12-18,10:11,Daily 2026-12-18,RAYMOND.NS,Raymond Limited,25 Dec 2026,1112.28
 2026-12-18,10:11,Daily 2026-12-18,ICICIPRULI.NS,ICICI Life Insurance Ltd,08 Jan 2027,454.98
 2026-12-18,10:11,Daily 2026-12-18,CONFIPET.NS,Confidence Petroleum India Limited,24 Dec 2026,58.2
-2026-12-18,10:11,Daily 2026-12-18,MSTCLTD.NS,MSTC Limited,01 Jan 2027,625.36
 2026-12-18,10:11,Daily 2026-12-18,VARROC.NS,Varroc Engineering Limited,22 Dec 2026,780.9
 2026-12-18,10:11,Daily 2026-12-18,UNIPARTS.NS,Uniparts India Limited,22 Dec 2026,648.23
-2026-12-18,10:11,Daily 2026-12-18,MARKSANS.NS,Marksans Pharma Limited,29 Jan 2027,288.29
 2026-12-21,18:21,Live 23:41 IST,HONASA.NS,Honasa Consumer Limited,02 Feb 2027,554.96
 2026-12-21,19:30,Live 00:46 IST,VAML.NS,Vedanta Aluminium Metal Limited,21 Dec 2026,348.4
 2026-12-21,19:30,Live 00:46 IST,ICICIAMC.NS,ICICI Prudential Asset Management Company Limited,21 Dec 2026,2897.09
@@ -282,9 +279,7 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-28,20:23,Live 01:43 IST,LGEINDIA.NS,LG Electronics India Limited,25 Jan 2027,1644.46
 2026-12-29,17:37,Live 22:57 IST,STLTECH.NS,Sterlite Technologies Limited,30 Dec 2026,588.63
 2026-12-30,12:30,Live 17:51 IST,CMPDI.NS,Central Mine Planning & Design Institute Limited,01 Mar 2027,201.64
-2026-12-30,12:30,Live 17:51 IST,SUNTV.NS,Sun TV Network Limited,05 Jan 2027,555.54
 2026-12-30,12:30,Live 17:51 IST,JSWCEMENT.NS,JSW Cement Limited,05 Jan 2027,122.11
-2026-12-30,12:30,Live 17:51 IST,AARTIIND.NS,Aarti Industries Limited,31 Dec 2026,435.04
 2026-12-30,12:30,Live 17:51 IST,EMMVEE.NS,Emmvee Photovoltaic Power Limited,06 Jan 2027,224.64
 2026-12-30,12:30,Live 17:51 IST,FINCABLES.NS,Finolex Cables Limited,05 Jan 2027,930.01
 2026-12-30,12:30,Live 17:51 IST,IDEA.NS,Vodafone Idea Limited,05 Jan 2027,9.96
@@ -297,9 +292,16 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-30,12:30,Live 17:51 IST,ACE.NS,Action Construction Equipment Limited,28 Jan 2027,1309.76
 2026-12-30,12:30,Live 17:51 IST,PETRONET.NS,Petronet LNG Limited,01 Jan 2027,335.17
 2026-12-30,12:30,Live 17:51 IST,BELRISE.NS,Belrise Industries Limited,01 Feb 2027,273.35
-2026-12-30,12:30,Live 17:51 IST,EMCURE.NS,Emcure Pharmaceuticals Limited,26 Feb 2027,2209.29
 2026-12-30,12:30,Live 17:51 IST,JSWINFRA.NS,JSW Infrastructure Limited,18 Feb 2027,329.06
 2026-12-30,12:30,Live 17:51 IST,VIJAYA.NS,Vijaya Diagnostic Centre Limited,05 Jan 2027,1534.66
 2026-12-30,12:30,Live 17:51 IST,MEDANTA.NS,Global Health Limited,02 Feb 2027,1581.48
-2026-12-30,12:30,Live 17:51 IST,HAL.NS,Hindustan Aeronautics Limited,03 Mar 2027,5214.44
 2026-12-30,12:30,Live 17:51 IST,TENNIND.NS,Tenneco Clean Air India Limited,31 Dec 2026,518.26
+2026-12-30,13:16,Live 18:41 IST,MSTCLTD.NS,MSTC Limited,04 Jan 2027,572.96
+2026-12-30,13:16,Live 18:41 IST,SUNTV.NS,Sun TV Network Limited,05 Jan 2027,555.54
+2026-12-30,13:16,Live 18:41 IST,AARTIIND.NS,Aarti Industries Limited,31 Dec 2026,435.04
+2026-12-30,13:16,Live 18:41 IST,RAYMOND.NS,Raymond Limited,04 Jan 2027,1091.57
+2026-12-30,13:16,Live 18:41 IST,KOLTEPATIL.NS,Kolte-Patil Developers Limited,05 Jan 2027,407.97
+2026-12-30,13:16,Live 18:41 IST,MIDHANI.NS,Mishra Dhatu Nigam Limited,03 Mar 2027,368.78
+2026-12-30,13:16,Live 18:41 IST,MARKSANS.NS,Marksans Pharma Limited,08 Mar 2027,264.63
+2026-12-30,13:16,Live 18:41 IST,EMCURE.NS,Emcure Pharmaceuticals Limited,26 Feb 2027,2206.68
+2026-12-30,13:16,Live 18:41 IST,HAL.NS,Hindustan Aeronautics Limited,17 Feb 2027,5214.81

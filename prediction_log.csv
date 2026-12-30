@@ -277,29 +277,29 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-22,17:11,Live 22:31 IST,CGCL.NS,Capri Global Capital Limited,01 Mar 2027,194.8
 2026-12-22,17:11,Live 22:31 IST,BALRAMCHIN.NS,Balrampur Chini Mills Limited,29 Jan 2027,626.79
 2026-12-23,17:01,Live 22:17 IST,ENGINERSIN.NS,Engineers India Limited,01 Feb 2027,321.41
-2026-12-24,15:19,Live 20:40 IST,CARBORUNIV.NS,Carborundum Universal Limited,04 Mar 2027,995.2
 2026-12-28,18:21,Live 23:45 IST,BOSCHLTD.NS,Bosch Limited,01 Feb 2027,2750.42
 2026-12-28,20:23,Live 01:43 IST,RRKABEL.NS,R R Kabel Limited,25 Dec 2026,1552.95
 2026-12-28,20:23,Live 01:43 IST,LGEINDIA.NS,LG Electronics India Limited,25 Jan 2027,1644.46
 2026-12-29,17:37,Live 22:57 IST,STLTECH.NS,Sterlite Technologies Limited,30 Dec 2026,588.63
-2026-12-30,11:28,Daily 2026-12-30,CMPDI.NS,Central Mine Planning & Design Institute Limited,01 Mar 2027,201.56
-2026-12-30,11:28,Daily 2026-12-30,SUNTV.NS,Sun TV Network Limited,05 Jan 2027,555.55
-2026-12-30,11:28,Daily 2026-12-30,JSWCEMENT.NS,JSW Cement Limited,05 Jan 2027,122.11
-2026-12-30,11:28,Daily 2026-12-30,AARTIIND.NS,Aarti Industries Limited,31 Dec 2026,435.04
-2026-12-30,11:28,Daily 2026-12-30,EMMVEE.NS,Emmvee Photovoltaic Power Limited,06 Jan 2027,224.64
-2026-12-30,11:28,Daily 2026-12-30,FINCABLES.NS,Finolex Cables Limited,05 Jan 2027,930.04
-2026-12-30,11:28,Daily 2026-12-30,IDEA.NS,Vodafone Idea Limited,05 Jan 2027,9.96
-2026-12-30,11:28,Daily 2026-12-30,ITCHOTELS.NS,ITC Hotels Limited,18 Jan 2027,200.01
-2026-12-30,11:28,Daily 2026-12-30,GLAXO.NS,GlaxoSmithKline Pharmaceuticals Limited,01 Feb 2027,2845.29
-2026-12-30,11:28,Daily 2026-12-30,ANTHEM.NS,Anthem Biosciences Limited,19 Jan 2027,1072.42
-2026-12-30,11:28,Daily 2026-12-30,ENRIN.NS,Siemens Energy India Limited,28 Jan 2027,3281.44
-2026-12-30,11:28,Daily 2026-12-30,IGIL.NS,International Gemological Institute Limited,31 Dec 2026,445.09
-2026-12-30,11:28,Daily 2026-12-30,ACE.NS,Action Construction Equipment Limited,28 Jan 2027,1309.76
-2026-12-30,11:28,Daily 2026-12-30,JSWINFRA.NS,JSW Infrastructure Limited,18 Feb 2027,329.06
-2026-12-30,11:28,Daily 2026-12-30,BELRISE.NS,Belrise Industries Limited,02 Feb 2027,273.32
-2026-12-30,11:28,Daily 2026-12-30,EMCURE.NS,Emcure Pharmaceuticals Limited,26 Feb 2027,2206.68
-2026-12-30,11:28,Daily 2026-12-30,PETRONET.NS,Petronet LNG Limited,01 Jan 2027,335.17
-2026-12-30,11:28,Daily 2026-12-30,VIJAYA.NS,Vijaya Diagnostic Centre Limited,05 Jan 2027,1534.64
-2026-12-30,11:28,Daily 2026-12-30,MEDANTA.NS,Global Health Limited,02 Feb 2027,1581.46
-2026-12-30,11:28,Daily 2026-12-30,HAL.NS,Hindustan Aeronautics Limited,03 Mar 2027,5216.12
-2026-12-30,11:28,Daily 2026-12-30,TENNIND.NS,Tenneco Clean Air India Limited,31 Dec 2026,518.26
+2026-12-30,12:30,Live 17:51 IST,CMPDI.NS,Central Mine Planning & Design Institute Limited,01 Mar 2027,201.64
+2026-12-30,12:30,Live 17:51 IST,SUNTV.NS,Sun TV Network Limited,05 Jan 2027,555.54
+2026-12-30,12:30,Live 17:51 IST,JSWCEMENT.NS,JSW Cement Limited,05 Jan 2027,122.11
+2026-12-30,12:30,Live 17:51 IST,AARTIIND.NS,Aarti Industries Limited,31 Dec 2026,435.04
+2026-12-30,12:30,Live 17:51 IST,EMMVEE.NS,Emmvee Photovoltaic Power Limited,06 Jan 2027,224.64
+2026-12-30,12:30,Live 17:51 IST,FINCABLES.NS,Finolex Cables Limited,05 Jan 2027,930.01
+2026-12-30,12:30,Live 17:51 IST,IDEA.NS,Vodafone Idea Limited,05 Jan 2027,9.96
+2026-12-30,12:30,Live 17:51 IST,ITCHOTELS.NS,ITC Hotels Limited,18 Jan 2027,200.01
+2026-12-30,12:30,Live 17:51 IST,GLAXO.NS,GlaxoSmithKline Pharmaceuticals Limited,28 Jan 2027,2849.49
+2026-12-30,12:30,Live 17:51 IST,ANTHEM.NS,Anthem Biosciences Limited,19 Jan 2027,1072.42
+2026-12-30,12:30,Live 17:51 IST,ENRIN.NS,Siemens Energy India Limited,28 Jan 2027,3281.44
+2026-12-30,12:30,Live 17:51 IST,CARBORUNIV.NS,Carborundum Universal Limited,10 Mar 2027,982.07
+2026-12-30,12:30,Live 17:51 IST,IGIL.NS,International Gemological Institute Limited,31 Dec 2026,445.09
+2026-12-30,12:30,Live 17:51 IST,ACE.NS,Action Construction Equipment Limited,28 Jan 2027,1309.76
+2026-12-30,12:30,Live 17:51 IST,PETRONET.NS,Petronet LNG Limited,01 Jan 2027,335.17
+2026-12-30,12:30,Live 17:51 IST,BELRISE.NS,Belrise Industries Limited,01 Feb 2027,273.35
+2026-12-30,12:30,Live 17:51 IST,EMCURE.NS,Emcure Pharmaceuticals Limited,26 Feb 2027,2209.29
+2026-12-30,12:30,Live 17:51 IST,JSWINFRA.NS,JSW Infrastructure Limited,18 Feb 2027,329.06
+2026-12-30,12:30,Live 17:51 IST,VIJAYA.NS,Vijaya Diagnostic Centre Limited,05 Jan 2027,1534.66
+2026-12-30,12:30,Live 17:51 IST,MEDANTA.NS,Global Health Limited,02 Feb 2027,1581.48
+2026-12-30,12:30,Live 17:51 IST,HAL.NS,Hindustan Aeronautics Limited,03 Mar 2027,5214.44
+2026-12-30,12:30,Live 17:51 IST,TENNIND.NS,Tenneco Clean Air India Limited,31 Dec 2026,518.26

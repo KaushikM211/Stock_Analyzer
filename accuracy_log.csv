@@ -1,5 +1,4 @@
 Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy_Price,Actual_Open,Actual_Price_Date,Error_Pct,Direction,Within_Threshold,Note
-2026-07-03,09:53,Live 15:11 IST,LALPATHLAB.NS,Dr. Lal PathLabs Limited,06 Jul 2026,1645.49,1641.1,2026-07-06,-0.27,UNDER,True,
 2026-07-06,12:36,Live 17:56 IST,ASIANPAINT.NS,Asian Paints Limited,07 Jul 2026,2757.95,2750.0,2026-07-07,-0.29,UNDER,True,
 2026-07-06,13:13,Live 18:32 IST,ABDL.NS,ALLIED BLEND N DISTILS L,07 Jul 2026,702.95,708.7,2026-07-07,0.82,OVER,True,
 2026-07-07,10:55,Live 16:12 IST,ZENTEC.NS,Zen Technologies Limited,08 Jul 2026,1868.29,1849.0,2026-07-08,-1.03,UNDER,True,
@@ -491,3 +490,5 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-28,18:21,Live 23:45 IST,VIJAYA.NS,Vijaya Diagnostic Centre Limited,29 Dec 2026,1569.94,1555.0,2026-12-29,-0.95,UNDER,True,
 2026-12-28,20:23,Live 01:43 IST,RRKABEL.NS,R R Kabel Limited,25 Dec 2026,1552.95,1553.1,2026-12-28,0.01,OVER,True,Checked on 2026-12-28 (next trading day after 25 Dec 2026)
 2026-12-29,17:37,Live 22:57 IST,STLTECH.NS,Sterlite Technologies Limited,30 Dec 2026,588.63,580.0,2026-12-30,-1.47,UNDER,True,
+2026-10-26,16:25,Live 21:43 IST,ACMESOLAR.NS,ACME Solar Holdings Limited,31 Dec 2026,377.12,410.0,2026-12-31,8.72,OVER,False,
+2026-12-30,15:19,Live 20:43 IST,UNIPARTS.NS,Uniparts India Limited,31 Dec 2026,630.11,629.4,2026-12-31,-0.11,UNDER,True,

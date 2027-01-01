@@ -285,24 +285,24 @@ Scan_Date,Run_Time,Run_Label,Stock,Company_Name,Predicted_Buy_Date,Predicted_Buy
 2026-12-30,16:41,Live 21:59 IST,CARBORUNIV.NS,Carborundum Universal Limited,10 Mar 2027,982.0
 2026-12-30,17:22,Live 22:42 IST,VIJAYA.NS,Vijaya Diagnostic Centre Limited,05 Jan 2027,1534.66
 2026-12-30,17:22,Live 22:42 IST,HAL.NS,Hindustan Aeronautics Limited,03 Mar 2027,5211.55
-2026-12-31,17:35,Live 22:54 IST,CMPDI.NS,Central Mine Planning & Design Institute Limited,01 Mar 2027,201.59
-2026-12-31,17:35,Live 22:54 IST,SUNTV.NS,Sun TV Network Limited,05 Jan 2027,554.74
-2026-12-31,17:35,Live 22:54 IST,AARTIIND.NS,Aarti Industries Limited,01 Jan 2027,437.09
-2026-12-31,17:35,Live 22:54 IST,EMMVEE.NS,Emmvee Photovoltaic Power Limited,06 Jan 2027,223.61
-2026-12-31,17:35,Live 22:54 IST,FINCABLES.NS,Finolex Cables Limited,05 Jan 2027,964.43
-2026-12-31,17:35,Live 22:54 IST,DHOOTTRANS.NS,Dhoot Transmission Limited,05 Jan 2027,1841.07
-2026-12-31,17:35,Live 22:54 IST,IDEA.NS,Vodafone Idea Limited,05 Jan 2027,10.15
-2026-12-31,17:35,Live 22:54 IST,ITCHOTELS.NS,ITC Hotels Limited,18 Jan 2027,200.74
-2026-12-31,17:35,Live 22:54 IST,TENNIND.NS,Tenneco Clean Air India Limited,20 Jan 2027,521.51
-2026-12-31,17:35,Live 22:54 IST,GLAXO.NS,GlaxoSmithKline Pharmaceuticals Limited,01 Feb 2027,2872.43
-2026-12-31,17:35,Live 22:54 IST,ANTHEM.NS,Anthem Biosciences Limited,01 Jan 2027,1063.36
-2026-12-31,17:35,Live 22:54 IST,JSWCEMENT.NS,JSW Cement Limited,11 Jan 2027,127.15
-2026-12-31,17:35,Live 22:54 IST,ENRIN.NS,Siemens Energy India Limited,28 Jan 2027,3293.74
-2026-12-31,17:35,Live 22:54 IST,JSWINFRA.NS,JSW Infrastructure Limited,09 Feb 2027,326.19
-2026-12-31,17:35,Live 22:54 IST,IGIL.NS,International Gemological Institute Limited,04 Jan 2027,458.12
-2026-12-31,17:35,Live 22:54 IST,EMCURE.NS,Emcure Pharmaceuticals Limited,26 Feb 2027,2194.19
-2026-12-31,17:35,Live 22:54 IST,BELRISE.NS,Belrise Industries Limited,03 Feb 2027,277.47
-2026-12-31,17:35,Live 22:54 IST,MEDANTA.NS,Global Health Limited,02 Feb 2027,1585.92
-2026-12-31,17:35,Live 22:54 IST,ACE.NS,Action Construction Equipment Limited,02 Feb 2027,1347.85
-2026-12-31,17:35,Live 22:54 IST,PETRONET.NS,Petronet LNG Limited,01 Jan 2027,336.86
 2026-12-31,17:35,Live 22:54 IST,STLTECH.NS,Sterlite Technologies Limited,01 Jan 2027,590.04
+2027-01-01,12:02,Daily 2027-01-01,CMPDI.NS,Central Mine Planning & Design Institute Limited,01 Mar 2027,204.79
+2027-01-01,12:02,Daily 2027-01-01,JSWCEMENT.NS,JSW Cement Limited,05 Jan 2027,124.6
+2027-01-01,12:02,Daily 2027-01-01,SUNTV.NS,Sun TV Network Limited,05 Jan 2027,559.5
+2027-01-01,12:02,Daily 2027-01-01,AARTIIND.NS,Aarti Industries Limited,04 Jan 2027,435.16
+2027-01-01,12:02,Daily 2027-01-01,EMMVEE.NS,Emmvee Photovoltaic Power Limited,06 Jan 2027,223.17
+2027-01-01,12:02,Daily 2027-01-01,FINCABLES.NS,Finolex Cables Limited,05 Jan 2027,966.11
+2027-01-01,12:02,Daily 2027-01-01,DHOOTTRANS.NS,Dhoot Transmission Limited,05 Jan 2027,1862.1
+2027-01-01,12:02,Daily 2027-01-01,IDEA.NS,Vodafone Idea Limited,05 Jan 2027,10.0
+2027-01-01,12:02,Daily 2027-01-01,ITCHOTELS.NS,ITC Hotels Limited,18 Jan 2027,203.44
+2027-01-01,12:02,Daily 2027-01-01,TENNIND.NS,Tenneco Clean Air India Limited,20 Jan 2027,516.22
+2027-01-01,12:02,Daily 2027-01-01,GLAXO.NS,GlaxoSmithKline Pharmaceuticals Limited,28 Jan 2027,2853.26
+2027-01-01,12:02,Daily 2027-01-01,ANTHEM.NS,Anthem Biosciences Limited,04 Jan 2027,1042.82
+2027-01-01,12:02,Daily 2027-01-01,ENRIN.NS,Siemens Energy India Limited,27 Jan 2027,3312.89
+2027-01-01,12:02,Daily 2027-01-01,PETRONET.NS,Petronet LNG Limited,04 Jan 2027,327.74
+2027-01-01,12:02,Daily 2027-01-01,IGIL.NS,International Gemological Institute Limited,04 Jan 2027,471.4
+2027-01-01,12:02,Daily 2027-01-01,ACE.NS,Action Construction Equipment Limited,03 Feb 2027,1323.74
+2027-01-01,12:02,Daily 2027-01-01,BELRISE.NS,Belrise Industries Limited,02 Feb 2027,275.65
+2027-01-01,12:02,Daily 2027-01-01,JSWINFRA.NS,JSW Infrastructure Limited,18 Feb 2027,328.56
+2027-01-01,12:02,Daily 2027-01-01,MEDANTA.NS,Global Health Limited,01 Feb 2027,1573.2
+2027-01-01,12:02,Daily 2027-01-01,EMCURE.NS,Emcure Pharmaceuticals Limited,26 Feb 2027,2200.34
